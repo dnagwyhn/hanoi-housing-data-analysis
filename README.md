@@ -1,34 +1,31 @@
-# 🏙️ Phân Tích Và Quản Lý Dữ Liệu Giá Nhà Tại Hà Nội
+# 🏙️ Phân Tích Dữ Liệu Giá Nhà Tại Hà Nội
 
-Đây là kho lưu trữ mã nguồn và tài liệu cho Bài tập lớn môn học. Dự án xây dựng một ứng dụng Dashboard tương tác bằng Python và Streamlit để trực quan hóa, tra cứu và cập nhật dữ liệu giá bất động sản (Nhà phố, Chung cư, Biệt thự) tại 12 quận nội thành Hà Nội.
+## 📖 Giới thiệu dự án
+Dự án này tập trung vào việc thu thập, tiền xử lý, phân tích và trực quan hóa dữ liệu giá nhà (Nhà phố, Chung cư, Biệt thự/Liền kề) tại 12 quận nội thành Hà Nội. Đồng thời, dự án cung cấp một ứng dụng Web tương tác (xây dựng bằng Streamlit) giúp người dùng tra cứu, đánh giá thị trường và cập nhật thông tin bất động sản một cách dễ dàng.
 
-## 🚀 Các tính năng chính
-
-1. **Dashboard Tổng Quan**: 
-   - Bản đồ phân bố giá nhà trực quan (Mapbox).
-   - Biểu đồ thống kê tỷ lệ loại hình bất động sản.
-   - Thống kê giá trung bình và số lượng nhà theo từng quận.
-2. **Tra Cứu Chi Tiết**: 
-   - Lọc dữ liệu linh hoạt theo Quận, Loại nhà, và Khoảng giá.
-   - Tìm kiếm thông minh theo tên dự án.
-3. **Cập Nhật Dữ Liệu**:
-   - Form nhập liệu trực tiếp trên web.
-   - Tự động lưu trữ tin đăng mới vào file `user_input.csv` và tích hợp ngay lập tức vào bản đồ.
+## 🚀 Các tính năng chính của Ứng dụng (Streamlit App)
+1. **📊 Dashboard Tổng Quan:**
+   - Bản đồ phân bố giá nhà tương tác (Mapbox).
+   - Thống kê tỷ lệ các loại hình nhà ở (Biểu đồ tròn).
+   - So sánh giá trung bình và số lượng nhà theo từng Quận (Biểu đồ cột/cột chồng).
+   - Xem dải giá và phát hiện các giá trị ngoại lai (Boxplot).
+2. **🔎 Tra Cứu Thông Tin:**
+   - Lọc bất động sản đa tiêu chí: Quận, Loại nhà, Khoảng giá.
+   - Tìm kiếm thông minh theo tên dự án (VD: Vinhomes, Ciputra...).
+3. **📝 Cập Nhật Dữ Liệu:**
+   - Form nhập tin đăng mới trực tiếp trên web.
+   - Tự động lưu vào `user_input.csv` và cập nhật tức thời lên bản đồ.
 
 ## 📁 Cấu trúc thư mục
+- `quan_ly_gia_nha.py`: File giao diện chính (Frontend) chạy bằng Streamlit.
+- `data_loader.py`: File xử lý dữ liệu (Backend), làm sạch giá, diện tích và gán tọa độ (Lat/Lon).
+- `housing_prices.xlsx`: Bộ dữ liệu gốc (Gồm 3 sheet: Nhà phố, Chung cư, Biệt thự liền kề).
+- `Bao_cao_BTL.docx`: Báo cáo chi tiết quá trình thực hiện bài tập lớn.
+- `Slide_Phan_tich.pptx`: Slide thuyết trình bảo vệ đề tài.
 
-- `QUAN_L~1.PY` (File chạy chính - App): Chứa mã nguồn giao diện Streamlit, thiết lập các biểu đồ Plotly và quản lý các tab chức năng.
-- `DATA_L~1.PY` (data_loader.py): Script xử lý dữ liệu (Pandas). Làm sạch dữ liệu giá, bóc tách diện tích, và ánh xạ tọa độ (vĩ độ, kinh độ) cho 12 quận.
-- `HOUSIN~1.XLS` (housing_prices.xlsx): Bộ dữ liệu thô thu thập được (gồm các sheet: Nhà phố, Chung cư, Biệt thự).
-- `BAOCAO~1.DOC`: Báo cáo chi tiết của dự án (Word).
-- `PHNTCH~1.PPT`: Slide thuyết trình bảo vệ bài tập lớn (PowerPoint).
-
-## 🛠️ Công nghệ sử dụng
-
-- **Ngôn ngữ**: Python
-- **Thư viện chính**: 
-  - `streamlit`: Xây dựng giao diện Web App.
-  - `pandas`, `numpy`: Xử lý, làm sạch và phân tích dữ liệu.
-  - `plotly`: Vẽ biểu đồ tương tác và bản đồ.
-  - `re`: Xử lý chuỗi (Regular Expression).
-  - `openpyxl`: Đọc/ghi file Excel.
+## 🛠️ Công nghệ & Thư viện sử dụng
+- **Ngôn ngữ:** Python (3.8 - 3.12)
+- **Xử lý dữ liệu:** `pandas`, `numpy`, `re` (Regular Expression)
+- **Trực quan hóa:** `plotly.express` (Python), `Tableau` (cho báo cáo chuyên sâu)
+- **Xây dựng Web App:** `streamlit`
+- **Đọc file Excel:** `openpyxl`
