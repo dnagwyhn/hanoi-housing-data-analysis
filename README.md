@@ -10,7 +10,7 @@ Toàn bộ quá trình tính toán, tổng hợp và xử lý dữ liệu thô �
 
 **1. Đối với Nhà phố (Nhà dân/Nhà ống):**
 Giá trị bất động sản được mô phỏng theo công thức: 
-> `Giá nhà = Giá đất nền × Diện tích × Giá hoàn thiện trung bình × Hệ số khấu hao`
+> `Giá nhà = Diện tích × Giá đất + Diện tích × Giá hoàn thiện/m² × Hệ số khấu hao`
 - **Giá đất nền:** Được nhóm tính toán và ước lượng dựa trên *Phụ lục Nghị quyết 40/2025/QĐ-UBND (Bảng giá đất nền Hà Nội 2025)*.
 - **Diện tích:** Lựa chọn khoảng diện tích nhà phố phổ biến nhất là **35m² - 60m²** (được nhóm thống nhất sau khi thảo luận kỹ lưỡng). Nhóm tiến hành tính toán cả mức giá sàn (áp dụng Min - 35m²) và mức giá trần (áp dụng Max - 60m²).
 - **Giá hoàn thiện trung bình/m²:** Được xác định bằng cách tham khảo chi phí thi công cao nhất (max) và thấp nhất (min) trên thị trường, sau đó tính trung bình.
